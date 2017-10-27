@@ -25,4 +25,5 @@ DELETE WHERE {
 Log in to the CVM server, go to `/shared/public/ns` then find the cached views and formats. 
 1. Remove Vocabulary level files, example: `osuAcademicUnits.html`, `osuAcademicUnits.jsonld`, `osuAcademicUnits.nt`
 2. Remove Term files, example: `osuAcademicUnits/TALPtSDu.html`, `osuAcademicUnits/TALPtSDu.jsonld`, `osuAcademicUnits/TALPtSDu.nt`
+
 Then these will return when requested with updated statements from Blazegraph.
