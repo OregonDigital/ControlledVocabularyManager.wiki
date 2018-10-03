@@ -1,0 +1,1 @@
+Feeding a Vocabulary's JSON-LD file into this converter worked really well to produce a CSV for the whole Vocabulary: http://convertcsv.com/json-to-csv.htm
