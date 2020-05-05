@@ -1,4 +1,4 @@
-Bulk Import skips the Review queue. It is assumed that new terms are already vetted and reviewed.
+Bulk Import skips the Review queue. It is assumed that new terms are already vetted and reviewed. This should only be done by those with the Admin role.
 
 **Sample CSV ( gwilliams-ons_01-40.csv ):**
 ```
@@ -31,7 +31,7 @@ Input and output paths can be anywhere, but need to be full paths:
 
 1. Open new JSON-LD file in text editor
 
-1. Visit http://opaquenamespace.org/load_rdf in browser
+1. Visit http://opaquenamespace.org/load_rdf in browser (log in first if not already)
 
 1. Paste entire contents of JSON-LD folder into text box
 
