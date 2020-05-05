@@ -27,7 +27,7 @@ Also, if there's an error on bulk ingest at any point, there may be some entries
 
 1. Run Rake task to convert CSV to JSON-LD. 
 Input and output paths can be anywhere, but need to be full paths:
-```bundle exec rake transform:csv_to_jsonld[~/Downloads/gwilliams-ons_01-40.csv,~/Downloads/gwilliams-ons_01-40.jsonld]```
+```bundle exec rake transform:csv_to_jsonld[/home/[username]/Downloads/gwilliams-ons_01-40.csv,/home/[username]/Downloads/gwilliams-ons_01-40.jsonld]```
 
 1. Open new JSON-LD file in text editor
 
