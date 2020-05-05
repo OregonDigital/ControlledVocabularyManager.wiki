@@ -39,4 +39,4 @@ Input and output paths can be anywhere, but need to be full paths:
 *  If successful, it will redirect to the first new term.
 *  If not successful, an error message should be shown. If the ID already exists, and you want to skip it and deal with it later, you can delete the entry from the JSON-LD file and try again.
 
-1. At this point, new bulk terms are not added to the search index. Request a reindex to be run. 
+At this point, new bulk terms are not added to the search index. Request a reindex to be run. 
