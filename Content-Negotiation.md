@@ -1,0 +1,1 @@
+Reference for using nginx: https://harshp.com/dev/semantic_web/rdfowl-content-negotiation-using-nginx
