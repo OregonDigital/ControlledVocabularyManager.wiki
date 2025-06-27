@@ -39,4 +39,4 @@ Input and output paths can be anywhere, but need to be full paths:
 *  If successful, it will redirect to the first new term.
 *  If not successful, an error message should be shown. If the ID already exists, and you want to skip it and deal with it later, you can delete the entry from the JSON-LD file and try again.
 
-At this point, new bulk terms are not added to the search index. Request a reindex to be run. 
+At this point, new bulk terms are not added to the search index or the listing page(s) for the vocabulary/vocabularies containing them. Request a reindex to be run, and for the cached .html, .nt, and .jsonld files for the vocabulary/vocabularies including the new terms, and the cached .html, .nt, and .jsonld files for the new terms themselves, to be deleted and regenerated.
